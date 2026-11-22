@@ -1,4 +1,3 @@
-
   // ==UserScript==
   // @name         FakePlayer Popup Blocker
   // @namespace    https://github.com/lotto-fey/adblockjs
