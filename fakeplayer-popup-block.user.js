@@ -1,12 +1,12 @@
-  // ==UserScript==
-  // @name         FakePlayer Popup Blocker
-  // @namespace    https://github.com/lotto-fey/adblockjs
-  // @version      1.0.0
-  // @description  Disable FakePlayer popup triggers while keeping video playback.
-  // @match        *://*/*
-  // @run-at       document-start
-  // @grant        none
-  // ==/UserScript==
+// ==UserScript==
+// @name         FakePlayer Popup Blocker
+// @namespace    https://github.com/lotto-fey/adblockjs
+// @version      1.0.0
+// @description  Disable FakePlayer popup triggers while keeping video playback.
+// @match        *://*/*
+// @run-at       document-start
+// @grant        none
+// ==/UserScript==
 
   (function () {
     'use strict';
